@@ -1,0 +1,6 @@
+export default function createProject(name) {
+  return {
+    name,
+    todos: []
+  };
+}

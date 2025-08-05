@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Todo App</title>
+<script defer src="main.js"></script></head>
+<body>
+  <div id="app">
+    <div id="sidebar">
+      <h2>Projects</h2>
+      <ul id="project-list"></ul>
+      <button id="add-project">Add Project</button>
+      <div id="add-project-form" style="display: none;">
+        <h3>Add New Project</h3>
+        <form id="project-form">
+          <input type="text" id="project-name" placeholder="Project Name" required>
+          <button type="submit">Create Project</button>
+          <button type="button" id="cancel-project">Cancel</button>
+        </form>
+      </div>
+    </div>
+    <div id="main">
+      <h2 id="current-project">Default</h2>
+      <button id="add-todo">Add Todo</button>
+      <div id="add-todo-form" style="display: none;">
+  <h3>Add Todo</h3>
+  <form id="todo-form">
+    <input type="text" id="todo-title" placeholder="Title" required>
+    <input type="text" id="todo-description" placeholder="Description">
+    <input type="date" id="todo-dueDate" required>
+    <select id="todo-priority">
+      <option value="low">Low</option>
+      <option value="medium">Medium</option>
+      <option value="high">High</option>
+    </select>
+    <textarea id="todo-notes" placeholder="Notes"></textarea>
+    <button type="submit">Add Todo</button>
+    <button type="button" id="cancel-todo">Cancel</button>
+  </form>
+</div>
+      <ul id="todo-list"></ul>
+    </div>
+    <div id="todo-details" style="display: none;">
+      <h3>Todo Details</h3>
+      <form id="edit-todo-form">
+        <input type="text" id="edit-title" placeholder="Title">
+        <input type="text" id="edit-description" placeholder="Description">
+        <input type="date" id="edit-dueDate">
+        <select id="edit-priority">
+          <option value="low">Low</option>
+          <option value="medium">Medium</option>
+          <option value="high">High</option>
+        </select>
+        <textarea id="edit-notes" placeholder="Notes"></textarea>
+        <button type="submit">Save</button>
+      </form>
+    </div>
+  </div>
+</body>
+</html>
